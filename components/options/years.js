@@ -41,7 +41,7 @@ function Years({ year, setYear, sx }) {
               letterSpacing: 'mono',
               fontSize: [1],
               display: 'inline-block',
-              float: 'left',
+              float: 'left'
             }}
           >
             2001
@@ -67,7 +67,7 @@ function Years({ year, setYear, sx }) {
               letterSpacing: 'mono',
               fontSize: [1],
               float: 'right',
-              display: 'inline-block',
+              display: 'inline-block'
             }}
           >
             2020
